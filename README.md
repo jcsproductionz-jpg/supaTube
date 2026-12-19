@@ -7,6 +7,14 @@ Watch the demo
 
 https://youtu.be/v5Hraa9Ok7I
 
+What's new in 1.5.0
+
+Rebuilt on the latest MPC plugin SDK (1.2). Same sound and presets you know.
+More reliable taps: Sat Band buttons respond better to single taps.
+Cleaner screen: larger value text and evenly spaced Q-Link highlights.
+MPC Sample support: runs as Knob FX.
+Free update for owners. Saved projects still open.
+
 
 
 What it does
